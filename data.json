@@ -1,6 +1,6 @@
 {
   "season": "2026–27",
-  "fetchedAt": "2026-11-27T03:57:00.270Z",
+  "fetchedAt": "2026-12-02T17:16:20.228Z",
   "references": {
     "resolved": 0,
     "labelled": 0,
@@ -7621,7 +7621,7 @@
             "points": 1
           },
           {
-            "name": "Ararat-Armenia",
+            "name": "Ararat-Armenia (Y)",
             "position": 36,
             "played": 5,
             "wins": 0,
@@ -16395,7 +16395,7 @@
             "points": 3
           },
           {
-            "name": "CSKA Sofia",
+            "name": "CSKA Sofia (Y)",
             "position": 32,
             "played": 4,
             "wins": 0,
@@ -16404,7 +16404,7 @@
             "points": 1
           },
           {
-            "name": "Heart of Midlothian",
+            "name": "Heart of Midlothian (Y)",
             "position": 33,
             "played": 4,
             "wins": 0,
@@ -16413,7 +16413,7 @@
             "points": 1
           },
           {
-            "name": "Getafe",
+            "name": "Getafe (Y)",
             "position": 34,
             "played": 4,
             "wins": 0,
@@ -16422,7 +16422,7 @@
             "points": 1
           },
           {
-            "name": "Pafos",
+            "name": "Pafos (Y)",
             "position": 35,
             "played": 4,
             "wins": 0,
@@ -16431,7 +16431,7 @@
             "points": 1
           },
           {
-            "name": "KuPS",
+            "name": "KuPS (Y)",
             "position": 36,
             "played": 4,
             "wins": 0,
