@@ -1,6 +1,6 @@
 {
   "season": "2026–27",
-  "fetchedAt": "2026-12-09T06:29:12.218Z",
+  "fetchedAt": "2026-12-10T10:11:25.207Z",
   "references": {
     "resolved": 0,
     "labelled": 0,
@@ -4191,63 +4191,90 @@
                 "time": "18:45",
                 "home": "Real Betis",
                 "away": "Como",
-                "score": null
+                "score": [
+                  0,
+                  0
+                ]
               },
               {
                 "date": "2026-12-09",
                 "time": "18:45",
                 "home": "Slovan Bratislava",
                 "away": "Shakhtar Donetsk",
-                "score": null
+                "score": [
+                  0,
+                  3
+                ]
               },
               {
                 "date": "2026-12-09",
                 "time": "21:00",
                 "home": "Arsenal",
                 "away": "Real Madrid",
-                "score": null
+                "score": [
+                  2,
+                  4
+                ]
               },
               {
                 "date": "2026-12-09",
                 "time": "21:00",
                 "home": "Borussia Dortmund",
                 "away": "Inter Milan",
-                "score": null
+                "score": [
+                  2,
+                  1
+                ]
               },
               {
                 "date": "2026-12-09",
                 "time": "21:00",
                 "home": "LASK",
                 "away": "Fenerbahçe",
-                "score": null
+                "score": [
+                  2,
+                  2
+                ]
               },
               {
                 "date": "2026-12-09",
                 "time": "21:00",
                 "home": "Liverpool",
                 "away": "Porto",
-                "score": null
+                "score": [
+                  1,
+                  2
+                ]
               },
               {
                 "date": "2026-12-09",
                 "time": "21:00",
                 "home": "PSV Eindhoven",
                 "away": "Atlético Madrid",
-                "score": null
+                "score": [
+                  1,
+                  1
+                ]
               },
               {
                 "date": "2026-12-09",
                 "time": "21:00",
                 "home": "Lens",
                 "away": "Bodø/Glimt",
-                "score": null
+                "score": [
+                  4,
+                  0
+                ]
               },
               {
                 "date": "2026-12-09",
                 "time": "21:00",
                 "home": "VfB Stuttgart",
                 "away": "Lille",
-                "score": null
+                "score": [
+                  0,
+                  1
+                ]
               }
             ]
           },
@@ -7342,7 +7369,7 @@
             "points": 15
           },
           {
-            "name": "Juventus",
+            "name": "Juventus (X)",
             "position": 2,
             "played": 5,
             "wins": 4,
@@ -7351,7 +7378,7 @@
             "points": 13
           },
           {
-            "name": "Ferencváros",
+            "name": "Ferencváros (X)",
             "position": 3,
             "played": 5,
             "wins": 4,
@@ -16143,7 +16170,7 @@
         ],
         "standings": [
           {
-            "name": "Monaco (X)",
+            "name": "Monaco (W)",
             "position": 1,
             "played": 4,
             "wins": 4,
