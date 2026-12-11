@@ -1,6 +1,6 @@
 {
   "season": "2026–27",
-  "fetchedAt": "2026-12-10T10:11:25.207Z",
+  "fetchedAt": "2026-12-11T11:24:58.954Z",
   "references": {
     "resolved": 0,
     "labelled": 0,
@@ -7360,327 +7360,327 @@
         ],
         "standings": [
           {
-            "name": "Bournemouth (X)",
+            "name": "Juventus (W)",
             "position": 1,
-            "played": 5,
+            "played": 6,
+            "wins": 5,
+            "draws": 1,
+            "losses": 0,
+            "points": 16
+          },
+          {
+            "name": "Bayer Leverkusen (X)",
+            "position": 2,
+            "played": 6,
             "wins": 5,
             "draws": 0,
-            "losses": 0,
+            "losses": 1,
             "points": 15
           },
           {
-            "name": "Juventus (X)",
-            "position": 2,
-            "played": 5,
-            "wins": 4,
-            "draws": 1,
-            "losses": 0,
-            "points": 13
+            "name": "Benfica (X)",
+            "position": 3,
+            "played": 6,
+            "wins": 5,
+            "draws": 0,
+            "losses": 1,
+            "points": 15
+          },
+          {
+            "name": "Bournemouth (X)",
+            "position": 4,
+            "played": 6,
+            "wins": 5,
+            "draws": 0,
+            "losses": 1,
+            "points": 15
           },
           {
             "name": "Ferencváros (X)",
-            "position": 3,
-            "played": 5,
+            "position": 5,
+            "played": 6,
             "wins": 4,
             "draws": 1,
-            "losses": 0,
+            "losses": 1,
             "points": 13
           },
           {
-            "name": "Bayer Leverkusen",
-            "position": 4,
-            "played": 5,
+            "name": "NEC (X)",
+            "position": 6,
+            "played": 6,
             "wins": 4,
-            "draws": 0,
+            "draws": 1,
             "losses": 1,
-            "points": 12
-          },
-          {
-            "name": "Benfica",
-            "position": 5,
-            "played": 5,
-            "wins": 4,
-            "draws": 0,
-            "losses": 1,
-            "points": 12
+            "points": 13
           },
           {
             "name": "Union Saint-Gilloise",
-            "position": 6,
-            "played": 5,
-            "wins": 3,
-            "draws": 2,
-            "losses": 0,
-            "points": 11
-          },
-          {
-            "name": "Beşiktaş",
             "position": 7,
-            "played": 5,
+            "played": 6,
             "wins": 3,
-            "draws": 1,
-            "losses": 1,
-            "points": 10
+            "draws": 3,
+            "losses": 0,
+            "points": 12
           },
           {
-            "name": "NEC",
+            "name": "AZ",
             "position": 8,
-            "played": 5,
-            "wins": 3,
-            "draws": 1,
-            "losses": 1,
-            "points": 10
+            "played": 6,
+            "wins": 4,
+            "draws": 0,
+            "losses": 2,
+            "points": 12
           },
           {
             "name": "Olympiacos",
             "position": 9,
-            "played": 5,
+            "played": 6,
+            "wins": 3,
+            "draws": 2,
+            "losses": 1,
+            "points": 11
+          },
+          {
+            "name": "TSG Hoffenheim",
+            "position": 10,
+            "played": 6,
             "wins": 3,
             "draws": 1,
-            "losses": 1,
+            "losses": 2,
             "points": 10
           },
           {
-            "name": "AZ",
-            "position": 10,
-            "played": 5,
+            "name": "Beşiktaş",
+            "position": 11,
+            "played": 6,
+            "wins": 3,
+            "draws": 1,
+            "losses": 2,
+            "points": 10
+          },
+          {
+            "name": "Red Bull Salzburg",
+            "position": 12,
+            "played": 6,
+            "wins": 3,
+            "draws": 1,
+            "losses": 2,
+            "points": 10
+          },
+          {
+            "name": "Crystal Palace",
+            "position": 13,
+            "played": 6,
+            "wins": 2,
+            "draws": 3,
+            "losses": 1,
+            "points": 9
+          },
+          {
+            "name": "Milan",
+            "position": 14,
+            "played": 6,
             "wins": 3,
             "draws": 0,
-            "losses": 2,
+            "losses": 3,
             "points": 9
           },
           {
             "name": "Anderlecht",
-            "position": 11,
-            "played": 5,
+            "position": 15,
+            "played": 6,
             "wins": 3,
             "draws": 0,
-            "losses": 2,
+            "losses": 3,
             "points": 9
           },
           {
-            "name": "Crystal Palace",
-            "position": 12,
-            "played": 5,
+            "name": "Viktoria Plzeň",
+            "position": 16,
+            "played": 6,
+            "wins": 3,
+            "draws": 0,
+            "losses": 3,
+            "points": 9
+          },
+          {
+            "name": "Rennes",
+            "position": 17,
+            "played": 6,
+            "wins": 2,
+            "draws": 3,
+            "losses": 1,
+            "points": 9
+          },
+          {
+            "name": "Lyon",
+            "position": 18,
+            "played": 6,
+            "wins": 2,
+            "draws": 3,
+            "losses": 1,
+            "points": 9
+          },
+          {
+            "name": "Celtic",
+            "position": 19,
+            "played": 6,
+            "wins": 3,
+            "draws": 0,
+            "losses": 3,
+            "points": 9
+          },
+          {
+            "name": "Real Sociedad",
+            "position": 20,
+            "played": 6,
             "wins": 2,
             "draws": 2,
-            "losses": 1,
+            "losses": 2,
+            "points": 8
+          },
+          {
+            "name": "Levski Sofia",
+            "position": 21,
+            "played": 6,
+            "wins": 2,
+            "draws": 2,
+            "losses": 2,
             "points": 8
           },
           {
             "name": "Sunderland",
-            "position": 13,
-            "played": 5,
+            "position": 22,
+            "played": 6,
             "wins": 2,
             "draws": 2,
-            "losses": 1,
-            "points": 8
-          },
-          {
-            "name": "Lyon",
-            "position": 14,
-            "played": 5,
-            "wins": 2,
-            "draws": 2,
-            "losses": 1,
-            "points": 8
-          },
-          {
-            "name": "TSG Hoffenheim",
-            "position": 15,
-            "played": 5,
-            "wins": 2,
-            "draws": 1,
             "losses": 2,
-            "points": 7
-          },
-          {
-            "name": "Levski Sofia",
-            "position": 16,
-            "played": 5,
-            "wins": 2,
-            "draws": 1,
-            "losses": 2,
-            "points": 7
+            "points": 8
           },
           {
             "name": "Dinamo Zagreb",
-            "position": 17,
-            "played": 5,
-            "wins": 2,
-            "draws": 1,
-            "losses": 2,
-            "points": 7
-          },
-          {
-            "name": "Red Bull Salzburg",
-            "position": 18,
-            "played": 5,
-            "wins": 2,
-            "draws": 1,
-            "losses": 2,
-            "points": 7
-          },
-          {
-            "name": "Viktoria Plzeň",
-            "position": 19,
-            "played": 5,
-            "wins": 2,
-            "draws": 0,
-            "losses": 3,
-            "points": 6
-          },
-          {
-            "name": "Milan",
-            "position": 20,
-            "played": 5,
-            "wins": 2,
-            "draws": 0,
-            "losses": 3,
-            "points": 6
-          },
-          {
-            "name": "OFI",
-            "position": 21,
-            "played": 5,
-            "wins": 2,
-            "draws": 0,
-            "losses": 3,
-            "points": 6
-          },
-          {
-            "name": "Rennes",
-            "position": 22,
-            "played": 5,
-            "wins": 1,
-            "draws": 3,
-            "losses": 1,
-            "points": 6
-          },
-          {
-            "name": "Torreense",
             "position": 23,
-            "played": 5,
+            "played": 6,
             "wins": 2,
-            "draws": 0,
+            "draws": 1,
             "losses": 3,
-            "points": 6
+            "points": 7
           },
           {
             "name": "Marseille",
             "position": 24,
-            "played": 5,
+            "played": 6,
+            "wins": 2,
+            "draws": 1,
+            "losses": 3,
+            "points": 7
+          },
+          {
+            "name": "Torreense",
+            "position": 25,
+            "played": 6,
             "wins": 2,
             "draws": 0,
-            "losses": 3,
+            "losses": 4,
             "points": 6
           },
           {
-            "name": "Celtic",
-            "position": 25,
-            "played": 5,
-            "wins": 2,
-            "draws": 0,
-            "losses": 3,
+            "name": "Celje",
+            "position": 26,
+            "played": 6,
+            "wins": 1,
+            "draws": 3,
+            "losses": 2,
             "points": 6
           },
           {
             "name": "Omonia",
-            "position": 26,
-            "played": 5,
+            "position": 27,
+            "played": 6,
             "wins": 2,
             "draws": 0,
-            "losses": 3,
+            "losses": 4,
             "points": 6
           },
           {
-            "name": "Real Sociedad",
-            "position": 27,
-            "played": 5,
-            "wins": 1,
-            "draws": 2,
-            "losses": 2,
-            "points": 5
-          },
-          {
-            "name": "Celje",
+            "name": "OFI",
             "position": 28,
-            "played": 5,
-            "wins": 1,
-            "draws": 2,
-            "losses": 2,
-            "points": 5
-          },
-          {
-            "name": "Sparta Prague",
-            "position": 29,
-            "played": 5,
-            "wins": 1,
-            "draws": 1,
-            "losses": 3,
-            "points": 4
-          },
-          {
-            "name": "Jagiellonia Białystok",
-            "position": 30,
-            "played": 5,
-            "wins": 1,
-            "draws": 1,
-            "losses": 3,
-            "points": 4
-          },
-          {
-            "name": "Sturm Graz",
-            "position": 31,
-            "played": 5,
-            "wins": 1,
-            "draws": 1,
-            "losses": 3,
-            "points": 4
-          },
-          {
-            "name": "Celta Vigo",
-            "position": 32,
-            "played": 5,
-            "wins": 1,
+            "played": 6,
+            "wins": 2,
             "draws": 0,
             "losses": 4,
+            "points": 6
+          },
+          {
+            "name": "Jagiellonia Białystok (Y)",
+            "position": 29,
+            "played": 6,
+            "wins": 1,
+            "draws": 2,
+            "losses": 3,
+            "points": 5
+          },
+          {
+            "name": "Lech Poznań (Y)",
+            "position": 30,
+            "played": 6,
+            "wins": 1,
+            "draws": 2,
+            "losses": 3,
+            "points": 5
+          },
+          {
+            "name": "Sparta Prague (Y)",
+            "position": 31,
+            "played": 6,
+            "wins": 1,
+            "draws": 1,
+            "losses": 4,
+            "points": 4
+          },
+          {
+            "name": "Celta Vigo (Y)",
+            "position": 32,
+            "played": 6,
+            "wins": 1,
+            "draws": 1,
+            "losses": 4,
+            "points": 4
+          },
+          {
+            "name": "Sturm Graz (Y)",
+            "position": 33,
+            "played": 6,
+            "wins": 1,
+            "draws": 1,
+            "losses": 4,
+            "points": 4
+          },
+          {
+            "name": "Lillestrøm (Y)",
+            "position": 34,
+            "played": 6,
+            "wins": 0,
+            "draws": 3,
+            "losses": 3,
             "points": 3
           },
           {
-            "name": "Lillestrøm",
-            "position": 33,
-            "played": 5,
-            "wins": 0,
-            "draws": 2,
-            "losses": 3,
-            "points": 2
-          },
-          {
-            "name": "Lech Poznań",
-            "position": 34,
-            "played": 5,
-            "wins": 0,
-            "draws": 2,
-            "losses": 3,
-            "points": 2
-          },
-          {
-            "name": "Hapoel Be'er Sheva",
+            "name": "Hapoel Be'er Sheva (Z)",
             "position": 35,
-            "played": 5,
+            "played": 6,
             "wins": 0,
             "draws": 1,
-            "losses": 4,
+            "losses": 5,
             "points": 1
           },
           {
-            "name": "Ararat-Armenia (Y)",
+            "name": "Ararat-Armenia (E)",
             "position": 36,
-            "played": 5,
+            "played": 6,
             "wins": 0,
             "draws": 0,
-            "losses": 5,
+            "losses": 6,
             "points": 0
           }
         ],
@@ -9160,126 +9160,180 @@
                 "time": "18:45",
                 "home": "AZ",
                 "away": "Sturm Graz",
-                "score": null
+                "score": [
+                  1,
+                  0
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "18:45",
                 "home": "Ararat-Armenia",
                 "away": "NEC",
-                "score": null
+                "score": [
+                  2,
+                  3
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "18:45",
                 "home": "Hapoel Be'er Sheva",
                 "away": "Juventus",
-                "score": null
+                "score": [
+                  1,
+                  5
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "18:45",
                 "home": "Jagiellonia Białystok",
                 "away": "Crystal Palace",
-                "score": null
+                "score": [
+                  2,
+                  2
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "18:45",
                 "home": "Marseille",
                 "away": "Celta Vigo",
-                "score": null
+                "score": [
+                  1,
+                  1
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "18:45",
                 "home": "Omonia",
                 "away": "Celtic",
-                "score": null
+                "score": [
+                  2,
+                  3
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "18:45",
                 "home": "Anderlecht",
                 "away": "TSG Hoffenheim",
-                "score": null
+                "score": [
+                  1,
+                  4
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "18:45",
                 "home": "Rennes",
                 "away": "Dinamo Zagreb",
-                "score": null
+                "score": [
+                  2,
+                  1
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "21:00",
                 "home": "Milan",
                 "away": "Sunderland",
-                "score": null
+                "score": [
+                  3,
+                  0
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "21:00",
                 "home": "Bournemouth",
                 "away": "Viktoria Plzeň",
-                "score": null
+                "score": [
+                  2,
+                  3
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "21:00",
                 "home": "Bayer Leverkusen",
                 "away": "Beşiktaş",
-                "score": null
+                "score": [
+                  4,
+                  0
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "21:00",
                 "home": "Red Bull Salzburg",
                 "away": "Sparta Prague",
-                "score": null
+                "score": [
+                  1,
+                  0
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "21:00",
                 "home": "Lech Poznań",
                 "away": "Ferencváros",
-                "score": null
+                "score": [
+                  2,
+                  1
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "21:00",
                 "home": "Celje",
                 "away": "Olympiacos",
-                "score": null
+                "score": [
+                  1,
+                  1
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "21:00",
                 "home": "Lyon",
                 "away": "Union Saint-Gilloise",
-                "score": null
+                "score": [
+                  2,
+                  2
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "21:00",
                 "home": "Levski Sofia",
                 "away": "Lillestrøm",
-                "score": null
+                "score": [
+                  3,
+                  3
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "21:00",
                 "home": "Real Sociedad",
                 "away": "Torreense",
-                "score": null
+                "score": [
+                  3,
+                  2
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "21:00",
                 "home": "Benfica",
                 "away": "OFI",
-                "score": null
+                "score": [
+                  6,
+                  1
+                ]
               }
             ]
           },
@@ -16172,325 +16226,325 @@
           {
             "name": "Monaco (W)",
             "position": 1,
-            "played": 4,
+            "played": 5,
+            "wins": 4,
+            "draws": 1,
+            "losses": 0,
+            "points": 13
+          },
+          {
+            "name": "Sint-Truiden (W)",
+            "position": 2,
+            "played": 5,
+            "wins": 4,
+            "draws": 1,
+            "losses": 0,
+            "points": 13
+          },
+          {
+            "name": "Trabzonspor (W)",
+            "position": 3,
+            "played": 5,
             "wins": 4,
             "draws": 0,
-            "losses": 0,
+            "losses": 1,
+            "points": 12
+          },
+          {
+            "name": "SC Freiburg (W)",
+            "position": 4,
+            "played": 5,
+            "wins": 4,
+            "draws": 0,
+            "losses": 1,
             "points": 12
           },
           {
             "name": "Brighton & Hove Albion (X)",
-            "position": 2,
-            "played": 4,
-            "wins": 3,
-            "draws": 1,
-            "losses": 0,
-            "points": 10
-          },
-          {
-            "name": "Sint-Truiden (X)",
-            "position": 3,
-            "played": 4,
-            "wins": 3,
-            "draws": 1,
-            "losses": 0,
-            "points": 10
-          },
-          {
-            "name": "Ajax",
-            "position": 4,
-            "played": 4,
-            "wins": 3,
-            "draws": 0,
-            "losses": 1,
-            "points": 9
-          },
-          {
-            "name": "Panathinaikos",
             "position": 5,
-            "played": 4,
+            "played": 5,
             "wins": 3,
-            "draws": 0,
-            "losses": 1,
-            "points": 9
+            "draws": 2,
+            "losses": 0,
+            "points": 11
           },
           {
-            "name": "Lugano",
+            "name": "Atalanta (X)",
             "position": 6,
-            "played": 4,
+            "played": 5,
             "wins": 3,
-            "draws": 0,
+            "draws": 1,
             "losses": 1,
-            "points": 9
+            "points": 10
           },
           {
-            "name": "Twente",
+            "name": "Lugano (X)",
             "position": 7,
-            "played": 4,
+            "played": 5,
             "wins": 3,
-            "draws": 0,
+            "draws": 1,
             "losses": 1,
-            "points": 9
+            "points": 10
           },
           {
-            "name": "Trabzonspor",
+            "name": "Universitatea Craiova (X)",
             "position": 8,
-            "played": 4,
+            "played": 5,
+            "wins": 3,
+            "draws": 1,
+            "losses": 1,
+            "points": 10
+          },
+          {
+            "name": "Brann (X)",
+            "position": 9,
+            "played": 5,
+            "wins": 3,
+            "draws": 1,
+            "losses": 1,
+            "points": 10
+          },
+          {
+            "name": "Ajax (X)",
+            "position": 10,
+            "played": 5,
             "wins": 3,
             "draws": 0,
-            "losses": 1,
+            "losses": 2,
             "points": 9
           },
           {
-            "name": "SC Freiburg",
-            "position": 9,
-            "played": 4,
+            "name": "Panathinaikos (X)",
+            "position": 11,
+            "played": 5,
             "wins": 3,
             "draws": 0,
-            "losses": 1,
+            "losses": 2,
             "points": 9
+          },
+          {
+            "name": "Twente (X)",
+            "position": 12,
+            "played": 5,
+            "wins": 3,
+            "draws": 0,
+            "losses": 2,
+            "points": 9
+          },
+          {
+            "name": "Nordsjælland (X)",
+            "position": 13,
+            "played": 5,
+            "wins": 2,
+            "draws": 2,
+            "losses": 1,
+            "points": 8
+          },
+          {
+            "name": "AGF (X)",
+            "position": 14,
+            "played": 5,
+            "wins": 2,
+            "draws": 2,
+            "losses": 1,
+            "points": 8
+          },
+          {
+            "name": "Copenhagen (X)",
+            "position": 15,
+            "played": 5,
+            "wins": 2,
+            "draws": 2,
+            "losses": 1,
+            "points": 8
+          },
+          {
+            "name": "Red Star Belgrade (X)",
+            "position": 16,
+            "played": 5,
+            "wins": 2,
+            "draws": 2,
+            "losses": 1,
+            "points": 8
+          },
+          {
+            "name": "Egnatia (X)",
+            "position": 17,
+            "played": 5,
+            "wins": 2,
+            "draws": 2,
+            "losses": 1,
+            "points": 8
+          },
+          {
+            "name": "Gent (X)",
+            "position": 18,
+            "played": 5,
+            "wins": 2,
+            "draws": 2,
+            "losses": 1,
+            "points": 8
           },
           {
             "name": "Braga",
-            "position": 10,
-            "played": 4,
+            "position": 19,
+            "played": 5,
             "wins": 2,
             "draws": 1,
-            "losses": 1,
+            "losses": 2,
             "points": 7
           },
           {
             "name": "Mjällby AIF",
-            "position": 11,
-            "played": 4,
-            "wins": 2,
-            "draws": 1,
-            "losses": 1,
-            "points": 7
-          },
-          {
-            "name": "Copenhagen",
-            "position": 12,
-            "played": 4,
-            "wins": 2,
-            "draws": 1,
-            "losses": 1,
-            "points": 7
-          },
-          {
-            "name": "Brann",
-            "position": 13,
-            "played": 4,
-            "wins": 2,
-            "draws": 1,
-            "losses": 1,
-            "points": 7
-          },
-          {
-            "name": "Atalanta",
-            "position": 14,
-            "played": 4,
-            "wins": 2,
-            "draws": 1,
-            "losses": 1,
-            "points": 7
-          },
-          {
-            "name": "Universitatea Craiova",
-            "position": 15,
-            "played": 4,
-            "wins": 2,
-            "draws": 1,
-            "losses": 1,
-            "points": 7
-          },
-          {
-            "name": "Hajduk Split",
-            "position": 16,
-            "played": 4,
-            "wins": 2,
-            "draws": 0,
-            "losses": 2,
-            "points": 6
-          },
-          {
-            "name": "AGF",
-            "position": 17,
-            "played": 4,
-            "wins": 1,
-            "draws": 2,
-            "losses": 1,
-            "points": 5
-          },
-          {
-            "name": "Jablonec",
-            "position": 18,
-            "played": 4,
-            "wins": 1,
-            "draws": 2,
-            "losses": 1,
-            "points": 5
-          },
-          {
-            "name": "Red Star Belgrade",
-            "position": 19,
-            "played": 4,
-            "wins": 1,
-            "draws": 2,
-            "losses": 1,
-            "points": 5
-          },
-          {
-            "name": "Nordsjælland",
             "position": 20,
-            "played": 4,
-            "wins": 1,
-            "draws": 2,
-            "losses": 1,
-            "points": 5
-          },
-          {
-            "name": "Egnatia",
-            "position": 21,
-            "played": 4,
-            "wins": 1,
-            "draws": 2,
-            "losses": 1,
-            "points": 5
-          },
-          {
-            "name": "Gent",
-            "position": 22,
-            "played": 4,
-            "wins": 1,
-            "draws": 2,
-            "losses": 1,
-            "points": 5
-          },
-          {
-            "name": "Kairat",
-            "position": 23,
-            "played": 4,
-            "wins": 1,
-            "draws": 2,
-            "losses": 1,
-            "points": 5
-          },
-          {
-            "name": "Iberia 1999",
-            "position": 24,
-            "played": 4,
-            "wins": 1,
+            "played": 5,
+            "wins": 2,
             "draws": 1,
             "losses": 2,
-            "points": 4
+            "points": 7
           },
           {
             "name": "Midtjylland",
-            "position": 25,
-            "played": 4,
-            "wins": 1,
+            "position": 21,
+            "played": 5,
+            "wins": 2,
             "draws": 1,
             "losses": 2,
+            "points": 7
+          },
+          {
+            "name": "Hajduk Split (Y)",
+            "position": 22,
+            "played": 5,
+            "wins": 2,
+            "draws": 0,
+            "losses": 3,
+            "points": 6
+          },
+          {
+            "name": "Jablonec (Y)",
+            "position": 23,
+            "played": 5,
+            "wins": 1,
+            "draws": 2,
+            "losses": 2,
+            "points": 5
+          },
+          {
+            "name": "Kairat (Y)",
+            "position": 24,
+            "played": 5,
+            "wins": 1,
+            "draws": 2,
+            "losses": 2,
+            "points": 5
+          },
+          {
+            "name": "Getafe (Z)",
+            "position": 25,
+            "played": 5,
+            "wins": 1,
+            "draws": 1,
+            "losses": 3,
             "points": 4
           },
           {
-            "name": "Borac Banja Luka",
+            "name": "CSKA Sofia (Z)",
             "position": 26,
-            "played": 4,
+            "played": 5,
+            "wins": 1,
+            "draws": 1,
+            "losses": 3,
+            "points": 4
+          },
+          {
+            "name": "Iberia 1999 (Z)",
+            "position": 27,
+            "played": 5,
+            "wins": 1,
+            "draws": 1,
+            "losses": 3,
+            "points": 4
+          },
+          {
+            "name": "Heart of Midlothian (Z)",
+            "position": 28,
+            "played": 5,
+            "wins": 1,
+            "draws": 1,
+            "losses": 3,
+            "points": 4
+          },
+          {
+            "name": "Pafos (Z)",
+            "position": 29,
+            "played": 5,
+            "wins": 1,
+            "draws": 1,
+            "losses": 3,
+            "points": 4
+          },
+          {
+            "name": "Borac Banja Luka (Z)",
+            "position": 30,
+            "played": 5,
             "wins": 1,
             "draws": 0,
-            "losses": 3,
+            "losses": 4,
             "points": 3
           },
           {
-            "name": "Riga",
-            "position": 27,
-            "played": 4,
+            "name": "Thun (Z)",
+            "position": 31,
+            "played": 5,
+            "wins": 1,
+            "draws": 0,
+            "losses": 4,
+            "points": 3
+          },
+          {
+            "name": "Inter Club d'Escaldes (Z)",
+            "position": 32,
+            "played": 5,
+            "wins": 1,
+            "draws": 0,
+            "losses": 4,
+            "points": 3
+          },
+          {
+            "name": "Riga (Z)",
+            "position": 33,
+            "played": 5,
             "wins": 0,
             "draws": 3,
-            "losses": 1,
+            "losses": 2,
             "points": 3
           },
           {
-            "name": "Inter Club d'Escaldes",
-            "position": 28,
-            "played": 4,
-            "wins": 1,
-            "draws": 0,
-            "losses": 3,
-            "points": 3
-          },
-          {
-            "name": "Lincoln Red Imps",
-            "position": 29,
-            "played": 4,
-            "wins": 1,
-            "draws": 0,
-            "losses": 3,
-            "points": 3
-          },
-          {
-            "name": "Thun",
-            "position": 30,
-            "played": 4,
-            "wins": 1,
-            "draws": 0,
-            "losses": 3,
-            "points": 3
-          },
-          {
-            "name": "Kauno Žalgiris",
-            "position": 31,
-            "played": 4,
-            "wins": 1,
-            "draws": 0,
-            "losses": 3,
-            "points": 3
-          },
-          {
-            "name": "CSKA Sofia (Y)",
-            "position": 32,
-            "played": 4,
-            "wins": 0,
-            "draws": 1,
-            "losses": 3,
-            "points": 1
-          },
-          {
-            "name": "Heart of Midlothian (Y)",
-            "position": 33,
-            "played": 4,
-            "wins": 0,
-            "draws": 1,
-            "losses": 3,
-            "points": 1
-          },
-          {
-            "name": "Getafe (Y)",
+            "name": "Lincoln Red Imps (Z)",
             "position": 34,
-            "played": 4,
-            "wins": 0,
-            "draws": 1,
-            "losses": 3,
-            "points": 1
+            "played": 5,
+            "wins": 1,
+            "draws": 0,
+            "losses": 4,
+            "points": 3
           },
           {
-            "name": "Pafos (Y)",
+            "name": "Kauno Žalgiris (Z)",
             "position": 35,
-            "played": 4,
-            "wins": 0,
-            "draws": 1,
-            "losses": 3,
-            "points": 1
+            "played": 5,
+            "wins": 1,
+            "draws": 0,
+            "losses": 4,
+            "points": 3
           },
           {
-            "name": "KuPS (Y)",
+            "name": "KuPS (E)",
             "position": 36,
-            "played": 4,
+            "played": 5,
             "wins": 0,
             "draws": 1,
-            "losses": 3,
+            "losses": 4,
             "points": 1
           }
         ],
@@ -17713,126 +17767,180 @@
                 "time": "16:30",
                 "home": "Kairat",
                 "away": "Universitatea Craiova",
-                "score": null
+                "score": [
+                  0,
+                  3
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "18:45",
                 "home": "Copenhagen",
                 "away": "Lugano",
-                "score": null
+                "score": [
+                  1,
+                  1
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "18:45",
                 "home": "Iberia 1999",
                 "away": "Red Star Belgrade",
-                "score": null
+                "score": [
+                  0,
+                  1
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "18:45",
                 "home": "Getafe",
                 "away": "Inter Club d'Escaldes",
-                "score": null
+                "score": [
+                  4,
+                  1
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "18:45",
                 "home": "KuPS",
                 "away": "CSKA Sofia",
-                "score": null
+                "score": [
+                  0,
+                  1
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "18:45",
                 "home": "Lincoln Red Imps",
                 "away": "Midtjylland",
-                "score": null
+                "score": [
+                  0,
+                  4
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "18:45",
                 "home": "Riga",
                 "away": "Atalanta",
-                "score": null
+                "score": [
+                  1,
+                  6
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "18:45",
                 "home": "SC Freiburg",
                 "away": "Panathinaikos",
-                "score": null
+                "score": [
+                  2,
+                  1
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "18:45",
                 "home": "Brann",
                 "away": "Braga",
-                "score": null
+                "score": [
+                  1,
+                  0
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "18:45",
                 "home": "Trabzonspor",
                 "away": "Jablonec",
-                "score": null
+                "score": [
+                  2,
+                  0
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "21:00",
                 "home": "AGF",
                 "away": "Twente",
-                "score": null
+                "score": [
+                  1,
+                  0
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "21:00",
                 "home": "Brighton & Hove Albion",
                 "away": "Monaco",
-                "score": null
+                "score": [
+                  2,
+                  2
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "21:00",
                 "home": "Thun",
                 "away": "Gent",
-                "score": null
+                "score": [
+                  2,
+                  3
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "21:00",
                 "home": "Heart of Midlothian",
                 "away": "Borac Banja Luka",
-                "score": null
+                "score": [
+                  1,
+                  0
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "21:00",
                 "home": "Hajduk Split",
                 "away": "Nordsjælland",
-                "score": null
+                "score": [
+                  0,
+                  4
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "21:00",
                 "home": "Sint-Truiden",
                 "away": "Ajax",
-                "score": null
+                "score": [
+                  2,
+                  0
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "21:00",
                 "home": "Egnatia",
                 "away": "Kauno Žalgiris",
-                "score": null
+                "score": [
+                  3,
+                  1
+                ]
               },
               {
                 "date": "2026-12-10",
                 "time": "21:00",
                 "home": "Mjällby AIF",
                 "away": "Pafos",
-                "score": null
+                "score": [
+                  0,
+                  1
+                ]
               }
             ]
           },
